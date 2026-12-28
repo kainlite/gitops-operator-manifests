@@ -36,7 +36,7 @@ spec:
           value: info
         - name: OTEL_EXPORTER_OTLP_ENDPOINT
           value: http://tempo.monitoring:4317
-        image: ghcr.io/kainlite/gitops-operator:3e3ecf359ae2c2b88c8a3ce659195dbfdc8b00d4
+        image: ghcr.io/kainlite/gitops-operator:d07e8408fbc0f28e6088adc13e426c0d05c5c15c
         imagePullPolicy: Always
         livenessProbe:
           failureThreshold: 5
